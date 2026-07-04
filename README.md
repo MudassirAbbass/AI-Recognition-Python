@@ -237,10 +237,6 @@ Advanced CNN (Shape)
 **
 |
 ---
-## 🔮 Future Roadmap
-- [ ] **Alphanumeric Expansion**: Support uppercase/lowercase English alphabet recognition (A-Z, a-z).
-- [ ] **Web Deployment**: Port models to TensorFlow.js for in-browser canvas drawings.
-- [ ] **On-Device Quantization**: Convert `.h5` weights to lightweight `.tflite` formats for mobile applications.
-- [ ] **Complex Shapes**: Train dataset to recognize polygons, ellipses, and hand-drawn stars.
+
 ---
-**Developed for Machine Learning Project | Made with ❤️ using Python & TensorFlow**
+**Developed for Machine Learning Project | Made with using Python & TensorFlow**
